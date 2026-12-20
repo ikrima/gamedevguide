@@ -81,6 +81,7 @@
 - ⭐⭐⭐ **RescueTime**: Auto track where my time goes
 - ⭐⭐⭐ **Houdini**
 - ⭐⭐⭐ **Workflowy**: tasking software
+- [ClosedLoop AI CLI](https://closedloop.sh/docs/cli/overview): Query product insights with source customer conversations and record feedback, goals, and work items from the terminal. Hosted account/workspace and source setup required; Node.js 22.12+, with a Free plan of 100,000 credits per month.
 - ⭐⭐⭐ **[Obsidian](https://obsidian.md)**: Knowledge management alternate since OneNote isn't progressing
   - Trillium: Currently trying this out as my onenote replacement
   - Notion: Knowledge management alternate since OneNote isnt progressing
